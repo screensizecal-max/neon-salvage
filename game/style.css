@@ -1,0 +1,49 @@
+/* Neon Salvage — deep-space navy, neon cyan and hot pink. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #070412; }
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #eaf6ff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.stage { width: min(1280px, 100vw); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0b0620;
+  cursor: crosshair;
+  touch-action: none;
+}
+.bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 4px;
+  font-size: 13px;
+  color: #9fb4d8;
+}
+.bar .spacer { flex: 1; }
+button {
+  cursor: pointer;
+  border: 1px solid #00e5ff;
+  background: #0b0620;
+  color: #eaf6ff;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+button:hover { background: #14224d; }
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

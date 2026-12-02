@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Neon Salvage — an arcade game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Neon Salvage: pilot the salvage drone, collect energy orbs, dodge mines and chaser drones"></canvas>
+  <div class="bar">
+    <span class="hint">Arrows / WASD or mouse to fly &middot; Space or click: pulse blast &middot; P: pause &middot; M: sound</span>
+    <span class="spacer"></span>
+    <button id="soundBtn" type="button">Sound on</button>
+    <button id="startBtn" type="button">Start / restart</button>
+  </div>
+</main>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
